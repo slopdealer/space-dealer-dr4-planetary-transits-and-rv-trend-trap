@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "All-Sky Audit of Gaia DR4 Planetary Transits and Bright Radial-Velocity Trends: The Sparse-Sampling Period-Alias Trap, Three Rescued Uncatalogued Hot Jupiters, the 21.2x TrendSB1 Error-Scale Discrepancy, and 3D Astrometrically Confirmed Dynamical Accelerators (AS-046)"
+message: "If you use these Gaia DR4 transit vetting tables, rescued Hot Jupiter ephemerides, TrendSB1 error-scale audits, 3D dynamical acceleration tables, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-046/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-planetary-transits-and-rv-trend-trap"

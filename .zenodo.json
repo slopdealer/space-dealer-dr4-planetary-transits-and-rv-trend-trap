@@ -1,0 +1,34 @@
+{
+  "title": "All-Sky Audit of Gaia DR4 Planetary Transits and Bright Radial-Velocity Trends: The Sparse-Sampling Period-Alias Trap, Three Rescued Uncatalogued Hot Jupiters, the 21.2x TrendSB1 Error-Scale Discrepancy, and 3D Astrometrically Confirmed Dynamical Accelerators (AS-046)",
+  "upload_type": "dataset",
+  "description": "Open-data publication archive for Space Dealer Astronomy Study AS-046 (Slop Dealer Research Institute, Perth, WA, Australia). Delivers a two-track all-sky audit and discovery campaign across Gaia DR4 exoplanet and non-linear spectroscopic catalogs with zero overlap against the 204-object Space Dealer Published Discovery Registry and all AS-034 targets. Track A audits 100% (N = 1,007) of gaiadr4.vari_planetary_transit (1,007/1,007 in gaia_exoplanet_candidates, 225 NASA NEA pscomppars confirmed planets, 509 NASA TESS TOIs, 224 AAVSO VSX variables, 90 gaiadr4.nss_two_body_orbit stellar binaries, 5 vari_eclipsing_binary, 4 eRASS1 X-ray sources, 438 uncatalogued -> 428 excluding AS-034, 146 clean bright dwarfs), proving a pervasive sparse-sampling period-alias trap across three independent ground-truth benchmarks: 69.3% (156/225) aliased among confirmed NASA planets (93.5% for num_in_transit <= 10; 100.0% for num_in_transit <= 6), 64.5% (327/507) among NASA TOIs, and 73.3% (66/90) against Gaia DR4's own nss_two_body_orbit periods. Expanding live multi-sector MAST TESS blind Box Least Squares (BLS) and 66-month ESA Gaia DR4 Cloud-Parquet EpochPhotometry vetting (50/50 Gaia curves, 29/50 TESS-covered isolated bright uncatalogued dwarfs, 60-arcsec Gaia DR4 neighbor dilution cones) recovers 14/29 (48.3%) genuine high-SNR periodic transiting/eclipsing systems (71.4% [10/14] aliased in Gaia; 51.7% [15/29] TESS-flat or systematic false positives), rescuing three brand-new uncatalogued Hot Jupiter candidates (TIC 89358360 at P = 3.37356 d, 37.8 sigma across 4 sectors from a 0.603 d Gaia alias; TIC 53689408 at P = 3.77456 d = 2xP_Gaia, 26.8 sigma TESS + 8.1 sigma 66-month Gaia 10-year lock, flat-bottomed U-shaped 1.19 R_Jup, sec = -1.08 sigma; TIC 332154665 at P = 3.94857 d, 31.5 sigma TESS + 16.5 sigma Gaia 10-year lock, central transit b = 0.08, 1.52 R_Jup) and resolving the TIC 95249565 0.26% TESS vs 1.66% Gaia depth discrepancy as a 1/3xP sub-harmonic fold dilution (true P = 15.998 d matching Gaia's own SB1 K1 = 16.5 km/s orbit and a 19.1 sigma Gaia lock, with zero 21-arcsec aperture crowding). Track B audits all 16,099 bright (G < 10.5) rows (and 79,653 all-G rows) of gaiadr4.nss_non_linear_spectro, exposing a 21.19x mean (25.60x median; 17.27x-27.66x across polynomial degrees d = 1..4) systematic error floor (~730 m/s/yr, flat with G) in TrendSB1 relative to photon-noise-scaled TrendSB1ScanAngleK1. Standard |dv/dt / err| >= 5 and >= 10 filters return 91.26% and 97.99% ScanAngleK1/K12 visual blends (4.48x higher ipd_frac_multi_peak) while discarding 99.70%-99.96% of genuine TrendSB1 accelerators, even though 60.92% (9,459/15,526; 61.75% [8,498/13,761] of nominal <2 sigma stars at median 37.2 sigma!) are independently confirmed in 3D gaiadr4.nss_acceleration_astro. Joint 3D dynamical vetting exposes TOI-6560.01 (HD 129159, +5,965 m/s/yr pure TrendSB1) as a >=0.80 M_sun (at 5 AU) outer stellar binary/triple, uncovers massive uncatalogued bright 3D accelerators HD 69602 (150.4 sigma), X-ray-loud interferometric calibrator HD 139487 (111.2 sigma, eRASS1 log L_X = 30.09), nearby 113 pc zero-IR-excess F5V dwarf HD 106431 (110.9 sigma), and HD 127031 (78.0 sigma), and benchmarks the trap on famous 21.3 pc 10.3-yr X-ray binary HD 120690 (trapped at nominal 2.79 sigma). Full paper: https://slopdealer.com/research/papers/as-046/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "vari_planetary_transit",
+    "nss_non_linear_spectro",
+    "nss_acceleration_astro",
+    "TESS",
+    "Hot Jupiters",
+    "period aliasing",
+    "TrendSB1",
+    "astrometric acceleration",
+    "TOI-6560",
+    "eROSITA eRASS1",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-046/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

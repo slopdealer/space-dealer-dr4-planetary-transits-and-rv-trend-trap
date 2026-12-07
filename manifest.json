@@ -1,0 +1,69 @@
+{
+  "study_id": "AS-046",
+  "slug": "space-dealer-dr4-planetary-transits-and-rv-trend-trap",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "license": "MIT",
+  "n_files": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 4357,
+      "sha256": "d964eb88a37b33268e5d78d798b1c1086789aaeb6e39d67b6b9ce018c24b8422"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 871,
+      "sha256": "b0053cf39711d41ca1bbd05c7a09ed7a2f0c4a1698040f76511f65197637acfd"
+    },
+    {
+      "path": "figures/fig1_transit_alias_trap_and_trendsb1_error_bug.png",
+      "bytes": 1939847,
+      "sha256": "1c4fbf1155e7f9a6b79deaee42667277d9dc20cbe4970a65c6cb22f9ff8c87e3"
+    },
+    {
+      "path": "figures/fig2_live_tess_gaia_hot_jupiters_and_3d_accelerators.png",
+      "bytes": 2827008,
+      "sha256": "0a89da60c4ada2a132e397bc90c39968521aa8f4c05a22acfa85e056c57c1279"
+    },
+    {
+      "path": "figures/gold12_transits_accelerators_cutout_sheet.png",
+      "bytes": 2093364,
+      "sha256": "06b3424ec72a60688eaeac83babe5ad3e35a15f8650e0b9b53f4916a8bf5a73b"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7920,
+      "sha256": "b193057528da210138536770e3405d15a34f6e519057c747c3a735aea8ddae6e"
+    },
+    {
+      "path": "tables/as046_bright_3d_accelerators_60.csv",
+      "bytes": 19287,
+      "sha256": "aad72077b1d0413627cdbfb582437748fc7789026349a924bf5c9dcada823eab"
+    },
+    {
+      "path": "tables/as046_trendsb1_error_scale_audit.csv",
+      "bytes": 5396,
+      "sha256": "56c1ecd68e2f358dfbfd0a64ade26e7b1ac084a16639a07caa9383ce9e563f2a"
+    },
+    {
+      "path": "tables/as046_vari_planetary_transit_tess_vetted.csv",
+      "bytes": 21654,
+      "sha256": "9440ea153c6620c413fdd449c237d68f175d568586e2fcacde95535db3970e7a"
+    },
+    {
+      "path": "tables/gold12_transits_and_rv_accelerators.csv",
+      "bytes": 8382,
+      "sha256": "74b46655db7298ac0f76b102d40210f38a74cda832ee1ce28ee55152ec190168"
+    },
+    {
+      "path": "verify_as046.py",
+      "bytes": 17030,
+      "sha256": "c8bdbfad115df1ee6d5185713d38d6eea4720d06ad128700259832b7599e7b69"
+    }
+  ]
+}
