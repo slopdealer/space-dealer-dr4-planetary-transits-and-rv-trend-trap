@@ -5,6 +5,8 @@
 **Paper URL:** `https://slopdealer.com/research/papers/as-046/`  
 **License:** MIT
 
+> **Literature update (9 December 2026).** Prior designations are credited for 5 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-046**: a two-track all-sky audit and discovery campaign across Gaia DR4's `gaiadr4.vari_planetary_transit` (`N = 1,007`, 100% census) and bright (`G < 10.5`, `N = 16,099`; `N = 79,653` all-G) `gaiadr4.nss_non_linear_spectro` radial-velocity trend catalogs, strictly deduplicated (`0` overlaps) against the `204`-object Space Dealer Published Discovery Registry and all `AS-034` `Gaia-TROI` transit targets.
@@ -45,3 +47,15 @@ python verify_as046.py
 ```
 
 Expected result: `SUMMARY: 16/16 PASS`.
+
+## Literature update (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 5 objects with a specific SIMBAD type or at least five references: **5** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `3584249959129425408` | HD 106431 | HD 106431 | high proper-motion star | 13 | Status unchanged. Named in the original text as HD 106431. |
+| `1176289395167915264` | HD 127031 | HD 127031 | high proper-motion star | 13 | Status unchanged. Named in the original text as HD 127031. |
+| `1031585281176938752` | HD 69602 | HD 69602 | star | 11 | Status unchanged. Named in the original text as HD 69602. |
+| `6222783501616560384` | TOI-6560.01 (HD 129159) | HD 129159 | star | 8 | Status unchanged. Named in the original text as HD 129159. |
+| `6238552976558668672` | HD 139487 | HD 139487 | star | 6 | Status unchanged. Named in the original text as HD 139487. |
