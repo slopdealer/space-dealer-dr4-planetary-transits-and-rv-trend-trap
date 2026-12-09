@@ -3,17 +3,22 @@
   "slug": "space-dealer-dr4-planetary-transits-and-rv-trend-trap",
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "license": "MIT",
-  "n_files": 12,
+  "n_files": 16,
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
       "path": ".zenodo.json",
-      "bytes": 4357,
-      "sha256": "d964eb88a37b33268e5d78d798b1c1086789aaeb6e39d67b6b9ce018c24b8422"
+      "bytes": 4720,
+      "sha256": "508c888a7af50edd56af565f976d2f23a921018e2b1b91bb9b2f176538b9fd81"
     },
     {
       "path": "CITATION.cff",
       "bytes": 871,
-      "sha256": "b0053cf39711d41ca1bbd05c7a09ed7a2f0c4a1698040f76511f65197637acfd"
+      "sha256": "9ca3273ea8bd7c9f144571d76b26a657d37046df8d30c44d2bae19135c050560"
     },
     {
       "path": "figures/fig1_transit_alias_trap_and_trendsb1_error_bug.png",
@@ -24,6 +29,11 @@
       "path": "figures/fig2_live_tess_gaia_hot_jupiters_and_3d_accelerators.png",
       "bytes": 2827008,
       "sha256": "0a89da60c4ada2a132e397bc90c39968521aa8f4c05a22acfa85e056c57c1279"
+    },
+    {
+      "path": "figures/fig3_epoch_rv_folds.png",
+      "bytes": 408849,
+      "sha256": "cbd5b9171153f081b699bacaa404f34c4ad1e420d1d98c0abb99b46d45407530"
     },
     {
       "path": "figures/gold12_transits_accelerators_cutout_sheet.png",
@@ -37,13 +47,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 7920,
-      "sha256": "55fbf27c32e1b19d46943e94e2157602066496da2943328b426519cd06009800"
+      "bytes": 13520,
+      "sha256": "929549d4dc80612dc5342496b91ece881503ccd18d957fc072fe5c0fdbb8da6a"
     },
     {
       "path": "tables/as046_bright_3d_accelerators_60.csv",
       "bytes": 19287,
       "sha256": "aad72077b1d0413627cdbfb582437748fc7789026349a924bf5c9dcada823eab"
+    },
+    {
+      "path": "tables/as046_epoch_rv_fold_summary.csv",
+      "bytes": 700,
+      "sha256": "3e1272f5cfcc17340d421074fc28967be73b1f200982ca5d6e0a39cd3c0a7663"
+    },
+    {
+      "path": "tables/as046_epoch_rv_measurements.csv",
+      "bytes": 9700,
+      "sha256": "2cf4d200db8d36734e6d09601d5a2163738dfcb6d97c5ee4a3c9abb39511a8ab"
     },
     {
       "path": "tables/as046_trendsb1_error_scale_audit.csv",
@@ -62,8 +82,8 @@
     },
     {
       "path": "verify_as046.py",
-      "bytes": 17030,
-      "sha256": "c8bdbfad115df1ee6d5185713d38d6eea4720d06ad128700259832b7599e7b69"
+      "bytes": 20030,
+      "sha256": "2338bc56276c5539b30c979840e6b12fc82d060b4a3b2d9b18a8c7f6cce40cbc"
     }
   ]
 }

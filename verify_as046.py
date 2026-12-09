@@ -73,6 +73,42 @@ def png_dims(p: Path) -> tuple[int, int]:
     return struct.unpack(">II", b[16:24])
 
 
+def epoch_rv_fits() -> dict[str, tuple[float, float, float]]:
+    """Weighted circular-orbit fit at the fixed transit period and epoch. Returns K, error on K, phase offset (deg) per TIC."""
+    summ = read_csv("tables/as046_epoch_rv_fold_summary.csv")
+    meas = read_csv("tables/as046_epoch_rv_measurements.csv")
+    out = {}
+    for s in summ:
+        period, t0 = float(s["period_d"]), float(s["t0_bjd"])
+        pts = [(float(m["bjd"]), float(m["rv_kms"]), float(m["rv_err_kms"])) for m in meas if m["tic"] == s["tic"]]
+        n = [[0.0] * 3 for _ in range(3)]
+        y = [0.0] * 3
+        basis = []
+        for t, vel, e in pts:
+            ph = 2 * math.pi * (t - t0) / period
+            x = (1.0, math.sin(ph), math.cos(ph))
+            basis.append((x, vel, e))
+            for i in range(3):
+                y[i] += x[i] * vel / e**2
+                for j in range(3):
+                    n[i][j] += x[i] * x[j] / e**2
+        det = (n[0][0] * (n[1][1] * n[2][2] - n[1][2] * n[2][1]) - n[0][1] * (n[1][0] * n[2][2] - n[1][2] * n[2][0]) + n[0][2] * (n[1][0] * n[2][1] - n[1][1] * n[2][0]))
+        inv = [[0.0] * 3 for _ in range(3)]
+        for i in range(3):
+            for j in range(3):
+                a, b = [q for q in range(3) if q != j], [c for c in range(3) if c != i]
+                inv[i][j] = (-1) ** (i + j) * (n[a[0]][b[0]] * n[a[1]][b[1]] - n[a[0]][b[1]] * n[a[1]][b[0]]) / det
+        beta = [sum(inv[i][j] * y[j] for j in range(3)) for i in range(3)]
+        chi2 = sum(((vel - sum(beta[i] * x[i] for i in range(3))) / e) ** 2 for x, vel, e in basis)
+        scale = max(1.0, math.sqrt(chi2 / (len(pts) - 3)))
+        k = math.hypot(beta[1], beta[2])
+        j1, j2 = beta[1] / k, beta[2] / k
+        kerr = math.sqrt(j1 * j1 * inv[1][1] + 2 * j1 * j2 * inv[1][2] + j2 * j2 * inv[2][2]) * scale
+        off = (math.degrees(math.atan2(-beta[2], -beta[1])) + 180.0) % 360.0 - 180.0
+        out[s["tic"]] = (k, kerr, off)
+    return out
+
+
 def main() -> int:
     results: list[tuple[str, bool, str]] = []
 
@@ -164,7 +200,7 @@ def main() -> int:
         and all(x["exofop_tois_ctois"] == "0/0" and x["nss_type"] == "" for x in (hj1, hj2, hj3))
     )
     check(
-        "05_tracka_three_rescued_hot_jupiters",
+        "05_tracka_three_transit_candidates_photometry",
         hj_ok,
         f"TIC89358360 P={hj1['true_period_d']}d ({hj1['tess_snr']}s); TIC53689408 P={hj2['true_period_d']}d ({hj2['tess_snr']}s, Gaia={hj2['gaia66m_snr']}s, flat={hj2['flat_ratio_t23_t14']}); TIC332154665 P={hj3['true_period_d']}d ({hj3['tess_snr']}s, Gaia={hj3['gaia66m_snr']}s, b={hj3['mandel_agol_b']})" if all(x is not None for x in (hj1, hj2, hj3)) else "missing",
         results,
@@ -353,6 +389,17 @@ def main() -> int:
                 if re.search(pat, txt, flags=re.IGNORECASE):
                     leaks.append(f"{p.relative_to(ROOT).as_posix()}:{pat}")
     check("16_publication_hygiene", len(leaks) == 0, f"0 forbidden tokens across all pack files (leaks={leaks})", results)
+
+    # 17-19. Epoch radial-velocity test added with the 9 December 2026 correction
+    fits = epoch_rv_fits()
+    summ = {r["tic"]: r for r in read_csv("tables/as046_epoch_rv_fold_summary.csv")}
+    refit_ok = set(fits) == set(summ) and len(fits) == 3 and all(abs(fits[t][0] - fval(summ[t]["k_kms"])) < 0.05 and abs(fits[t][1] - fval(summ[t]["k_err_kms"])) < 0.05 for t in fits)
+    check("17_epoch_rv_refit", refit_ok, "K and its error refitted from the epoch measurement table for all 3 candidates", results)
+    k, ke, off = fits["53689408"]
+    check("18_tic53689408_withdrawn", k / ke > 5.0 and abs(off) < 20.0, f"K = {k:.1f} +/- {ke:.1f} km/s, {off:+.0f} deg from the transit phase (not a planet)", results)
+    k1, ke1, _ = fits["89358360"]
+    k2, ke2, _ = fits["332154665"]
+    check("19_remaining_candidates", k1 / ke1 < 2.0 and k1 + 3 * ke1 < 10.0 and k2 / ke2 < 2.0, f"TIC 89358360 K = {k1:.1f} +/- {ke1:.1f} km/s (no stellar companion); TIC 332154665 K = {k2:.1f} +/- {ke2:.1f} km/s (no constraint)", results)
 
     n_pass = sum(1 for _, ok, _ in results if ok)
     print(f"\nSUMMARY: {n_pass}/{len(results)} PASS")

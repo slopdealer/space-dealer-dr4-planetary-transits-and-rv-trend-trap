@@ -1,0 +1,4 @@
+source_id,tic,period_d,t0_bjd,assumed_mstar_msun,n_epochs_published,n_epochs_valid,median_epoch_err_kms,chi2_constant,chi2_sine,dof_sine,k_kms,k_err_kms,k_over_err,phase_offset_deg,permutation_p,m2_mjup_best,k_3sigma_upper_kms,m2_mjup_3sigma_upper,verdict
+2919051402923769728,53689408,3.774558,2460672.27681,1.4,62,58,7.03,143.1,63.2,55,9.48,1.15,8.2,-11.9,0.0002,95,12.93,131,WITHDRAWN_STELLAR_COMPANION
+6787513534299672576,89358360,3.373564,2460177.21747,1.15,25,25,5.59,28.7,27.9,22,1.72,2.18,0.8,102.4,0.5411,14,8.26,69,CANDIDATE_STELLAR_COMPANION_EXCLUDED
+413428264820304896,332154665,3.948571,2459902.08181,1.5,61,57,15.96,71.7,70.4,54,3.43,3.52,1.0,-107.8,0.4291,35,13.99,152,NO_RV_CONSTRAINT
