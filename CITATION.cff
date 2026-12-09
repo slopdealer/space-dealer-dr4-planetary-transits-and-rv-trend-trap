@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "All-Sky Audit of Gaia DR4 Planetary Transits and Bright Radial-Velocity Trends: The Sparse-Sampling Period-Alias Trap, Three Rescued Uncatalogued Hot Jupiters, the 21.2x TrendSB1 Error-Scale Discrepancy, and 3D Astrometrically Confirmed Dynamical Accelerators (AS-046)"
+title: "Period Aliases in Gaia DR4 Planetary Transits and an Error-Scale Difference in Gaia DR4 Radial-Velocity Trends, with TESS and Astrometric Follow-Up (AS-046)"
 message: "If you use these Gaia DR4 transit vetting tables, rescued Hot Jupiter ephemerides, TrendSB1 error-scale audits, 3D dynamical acceleration tables, or verification scripts, please cite this study."
 type: dataset
 authors:

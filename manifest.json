@@ -12,13 +12,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 4720,
-      "sha256": "508c888a7af50edd56af565f976d2f23a921018e2b1b91bb9b2f176538b9fd81"
+      "bytes": 4608,
+      "sha256": "7e4ef45a61bd390c40722bb597c518ebf8986ec360b0cb95823a6091bca8c9db"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 871,
-      "sha256": "9ca3273ea8bd7c9f144571d76b26a657d37046df8d30c44d2bae19135c050560"
+      "bytes": 759,
+      "sha256": "ab8f27738a8e4a2b7e1874cf35a5d0d3fbac6208eb3b217470ea4fe148c9602b"
     },
     {
       "path": "figures/fig1_transit_alias_trap_and_trendsb1_error_bug.png",
@@ -47,8 +47,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13520,
-      "sha256": "929549d4dc80612dc5342496b91ece881503ccd18d957fc072fe5c0fdbb8da6a"
+      "bytes": 14446,
+      "sha256": "651571d30cf994b0076b9d0b1df0bfc6947eed6efc1b4459074086ae64a8f608"
     },
     {
       "path": "tables/as046_bright_3d_accelerators_60.csv",
