@@ -12,13 +12,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 4608,
-      "sha256": "7e4ef45a61bd390c40722bb597c518ebf8986ec360b0cb95823a6091bca8c9db"
+      "bytes": 2026,
+      "sha256": "4c019692324fa6e5e44b2b8f09fcdca2b0beb0322549f2917dc1edc6fb14a974"
     },
     {
       "path": "CITATION.cff",
       "bytes": 759,
-      "sha256": "ab8f27738a8e4a2b7e1874cf35a5d0d3fbac6208eb3b217470ea4fe148c9602b"
+      "sha256": "53f8187a04a56a30ba9f2b479bb446fb384cc298bb67c761745006bb48ffee10"
     },
     {
       "path": "figures/fig1_transit_alias_trap_and_trendsb1_error_bug.png",
