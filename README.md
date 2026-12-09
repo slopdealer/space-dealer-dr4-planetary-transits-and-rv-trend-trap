@@ -7,11 +7,11 @@
 **Paper URL:** `https://slopdealer.com/research/papers/as-046/`  
 **License:** MIT
 
-> **Literature update (9 December 2026).** Prior designations are credited for 5 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+> **Literature update (9 December 2026).** Prior designations are credited for 5 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
 > **Correction (9 December 2026).** One of the three Hot Jupiter candidates reported below, `TIC 53689408` (`Gaia DR4 2919051402923769728`), is withdrawn. Gaia DR4 epoch radial velocities show a semi-amplitude of `9.5 +/- 1.2 km/s` at the transit period, in phase with the transits, so the companion has about `0.09 M_sun` and is not a planet. `TIC 89358360` remains a candidate (a stellar companion is excluded, a brown dwarf is not). `TIC 332154665` has no usable velocity constraint and is an unvalidated transit candidate. The test follows the epoch radial-velocity vetting of Binnenfeld et al. 2026 (`arXiv:2612.03385`). See the section "Correction: epoch radial-velocity test" below.
 
-> **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+> **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
 ## Overview
 
