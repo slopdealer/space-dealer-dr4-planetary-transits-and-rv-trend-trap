@@ -372,7 +372,7 @@ def main() -> int:
 
     # 15. Strict LF Line Endings Across All Text Files in Publication Pack
     crlf_files = []
-    for p in sorted(ROOT.rglob("*")):
+    for p in sorted([q for q in ROOT.rglob("*") if ".git" not in q.parts]):
         if p.is_file() and (p.name == "LICENSE" or p.suffix.lower() in {".md", ".json", ".cff", ".csv", ".py"}):
             if b"\r" in p.read_bytes():
                 crlf_files.append(p.relative_to(ROOT).as_posix())
@@ -380,7 +380,7 @@ def main() -> int:
 
     # 16. Zero Forbidden Tokens / Em-Dashes / Hardware or Internal Codename Leaks
     leaks = []
-    for p in sorted(ROOT.rglob("*")):
+    for p in sorted([q for q in ROOT.rglob("*") if ".git" not in q.parts]):
         if p.is_file() and (p.name == "LICENSE" or p.suffix.lower() in {".md", ".json", ".cff", ".csv", ".py"}):
             if p.name == "verify_as046.py":
                 continue
