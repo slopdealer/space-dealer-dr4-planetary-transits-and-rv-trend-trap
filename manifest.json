@@ -3,7 +3,7 @@
   "slug": "space-dealer-dr4-planetary-transits-and-rv-trend-trap",
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "license": "MIT",
-  "n_files": 16,
+  "n_files": 17,
   "files": [
     {
       "path": ".gitattributes",
@@ -12,13 +12,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2045,
-      "sha256": "8f9478500fade4e623d091b3cb56415245d2cd7970286c03a8ebe14bf23839dd"
+      "bytes": 1995,
+      "sha256": "bc4d28f276d0594d2ec9d0c4b637496813f513ac6991c9593890806c8fd59312"
     },
     {
       "path": "CITATION.cff",
       "bytes": 759,
-      "sha256": "4a85b19f1aa978f27a9e1facac34b0cdf300499148e4b59a76ef81c338a404e8"
+      "sha256": "171bfd4d776bebc83d3c0c1be7b69f5ee97983a2713026ce8b08ecf32dd8e7cf"
     },
     {
       "path": "figures/fig1_transit_alias_trap_and_trendsb1_error_bug.png",
@@ -84,6 +84,11 @@
       "path": "verify_as046.py",
       "bytes": 20106,
       "sha256": "a0732e404448e71498a1b33f66b166791e14b84dad98a3afe66aedf181d52920"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 343,
+      "sha256": "c1fbfd74da3b17b0a80f6ce7ccaa091a6aa56e936a10fdab251aec683c7d3c46"
     }
   ]
 }

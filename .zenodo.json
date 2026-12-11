@@ -1,7 +1,7 @@
 {
   "title": "Period Aliases in Gaia DR4 Planetary Transits and an Error-Scale Difference in Gaia DR4 Radial-Velocity Trends, with TESS and Astrometric Follow-Up (AS-046)",
   "upload_type": "dataset",
-  "description": "Gaia DR4's planetary-transit table assigns aliased periods to most of the known planets it contains (69 percent of 225), an expected effect of sparse sampling (Panahi et al. 2022), and TESS recovers the true periods of several signals. Of the three giant-planet candidates first reported here, TIC 53689408 is a low-mass star on Gaia epoch velocities, TIC 89358360 was already a TESS candidate and its grazing V-shaped transit may be an eclipsing binary, and TIC 332154665 has no velocity constraint. Gaia DR4 TrendSB1 radial-velocity trends carry errors about 21 times larger than TrendSB1ScanAngleK1 solutions, so significance cuts discard many stars that Gaia astrometry shows are accelerating, among them the known astrometric binaries HD 69602, HD 106431 and HD 127031. HD 129159, host of TOI-6560.01, shows a trend implying a companion of at least 0.8 solar masses. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-046/",
+  "description": "Gaia DR4's planetary-transit table assigns aliased periods to most of the known planets it contains (69 percent of 225), an expected effect of sparse sampling (Panahi et al. 2022), and TESS recovers the true periods of several signals. Of the three giant-planet candidates first reported here, TIC 53689408 is a low-mass star on Gaia epoch velocities, TIC 89358360 was already a TESS candidate and its grazing V-shaped transit may be an eclipsing binary, and TIC 332154665 has no velocity constraint. Gaia DR4 TrendSB1 radial-velocity trends carry errors about 21 times larger than TrendSB1ScanAngleK1 solutions, so significance cuts discard many stars that Gaia astrometry shows are accelerating, among them the known astrometric binaries HD 69602, HD 106431 and HD 127031. HD 129159, host of TOI-6560.01, shows a trend implying a companion of at least 0.8 solar masses. Version 1.2.1 (2026-12-11) lists the catalogue audit table of 11 December 2026 in the SHA-256 manifest. It supersedes version 1.2.0. Full paper: https://slopdealer.com/research/papers/as-046/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -31,6 +31,6 @@
       "scheme": "url"
     }
   ],
-  "version": "1.2.0",
+  "version": "1.2.1",
   "publication_date": "2026-12-11"
 }
